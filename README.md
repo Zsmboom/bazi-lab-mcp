@@ -1,5 +1,7 @@
 # bazi-lab-mcp
 
+[![bazi-lab-mcp MCP server](https://glama.ai/mcp/servers/Zsmboom/bazi-lab-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Zsmboom/bazi-lab-mcp)
+
 > MCP server for accurate **BaZi (Four Pillars of Destiny)** — bridges Claude, ChatGPT, Cursor and
 > other MCP clients to the free, deterministic engine hosted at [bazi-lab.com](https://www.bazi-lab.com).
 
