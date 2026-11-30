@@ -5,6 +5,9 @@
 > MCP server for accurate **BaZi (Four Pillars of Destiny)** — bridges Claude, ChatGPT, Cursor and
 > other MCP clients to the free, deterministic engine hosted at [bazi-lab.com](https://www.bazi-lab.com).
 
+**🌐 Website:** [bazi-lab.com](https://www.bazi-lab.com) — the free calculator, luck-pillars curve and on-site agent behind this engine
+**📖 Developer docs:** [bazi-lab.com/developers/mcp](https://www.bazi-lab.com/developers/mcp)
+
 **This process stores nothing and calls no AI model.** It is a thin stdio bridge: every tool call is
 forwarded to the hosted engine, which computes with calendar code and returns structured JSON. Results
 carry a `source` attribution with canonical page URLs so any answer can be verified on the site.
