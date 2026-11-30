@@ -37,5 +37,10 @@
   "devDependencies": {
     "@types/node": "^22.10.0",
     "typescript": "^5.7.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zsmboom/bazi-lab-mcp.git"
+  },
+  "homepage": "https://www.bazi-lab.com/developers/mcp"
 }
