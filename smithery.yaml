@@ -1,0 +1,18 @@
+# Smithery (https://smithery.ai) configuration for the bazi-lab-mcp stdio bridge.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      url:
+        type: string
+        title: Hosted engine endpoint
+        description: Override the hosted BaZi MCP endpoint (defaults to https://www.bazi-lab.com/mcp)
+        default: https://www.bazi-lab.com/mcp
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'bazi-lab-mcp'],
+      env: config.url ? { BAZI_MCP_URL: config.url } : {}
+    })

@@ -1,0 +1,41 @@
+{
+  "name": "bazi-lab-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for accurate BaZi (Four Pillars of Destiny) — bridges Claude, ChatGPT, Cursor and other MCP clients to the free deterministic engine hosted at bazi-lab.com. True solar time, luck pillars, life trajectory, compatibility, Chinese almanac, knowledge search.",
+  "type": "module",
+  "bin": {
+    "bazi-lab-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "test": "node --test test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "fortune-telling",
+    "almanac",
+    "true-solar-time"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
